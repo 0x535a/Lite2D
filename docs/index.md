@@ -9,11 +9,11 @@ hero:
     alt: Lite2D 应用图标
   actions:
     - theme: brand
-      text: 下载 v1.8.0 · ARM64
-      link: https://github.com/0x535a/Lite2D/releases/download/v1.8.0/Lite2D-1.8.0-macOS-arm64.zip
+      text: 下载 v1.8.1 · ARM64
+      link: https://github.com/0x535a/Lite2D/releases/download/v1.8.1/Lite2D-1.8.1-macOS-arm64.zip
     - theme: alt
       text: 发布说明
-      link: /changelog#v1-8-0
+      link: /changelog#v1-8-1
     - theme: alt
       text: 历史版本
       link: https://github.com/0x535a/Lite2D/releases
